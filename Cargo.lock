@@ -7060,7 +7060,7 @@ dependencies = [
 ]
 
 [[package]]
-name = "rustdesk"
+name = "lepapyrusnoir"
 version = "1.5.3"
 dependencies = [
  "android-wakelock",
